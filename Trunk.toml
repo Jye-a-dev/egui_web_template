@@ -1,0 +1,12 @@
+[build]
+target = "index.html"
+dist = "dist"
+public_url = "/"
+
+[watch]
+ignore = [
+  "node_modules",
+  "dist",
+  "target",
+  ".git",
+]
